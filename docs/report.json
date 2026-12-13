@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-13T03:09:47.744Z",
+  "updated": "2026-12-13T18:15:48.218Z",
   "total": 3,
   "results": [
     {
       "url": "https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub.txt",
       "status": "healthy",
-      "latency": 144,
-      "speedMbps": 107
+      "latency": 125,
+      "speedMbps": 123
     },
     {
       "url": "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/ss_iran.txt",
       "status": "healthy",
-      "latency": 46,
-      "speedMbps": 1126
+      "latency": 103,
+      "speedMbps": 503
     },
     {
       "url": "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/vless_iran.txt",
       "status": "healthy",
-      "latency": 114,
-      "speedMbps": 6387
+      "latency": 66,
+      "speedMbps": 11032
     }
   ]
 }
