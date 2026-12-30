@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:01:03.843Z",
+  "updated": "2026-12-30T15:27:40.609Z",
   "total": 3,
   "results": [
     {
@@ -11,14 +11,14 @@
     {
       "url": "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/ss_iran.txt",
       "status": "healthy",
-      "latency": 57,
-      "speedMbps": 909
+      "latency": 144,
+      "speedMbps": 360
     },
     {
       "url": "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/vless_iran.txt",
       "status": "healthy",
-      "latency": 116,
-      "speedMbps": 6277
+      "latency": 292,
+      "speedMbps": 2494
     }
   ]
 }
